@@ -1,0 +1,63 @@
+/* Shared styles for the 802101 captive portals. */
+:root {
+  color-scheme: light;
+  --brand: #0a5cad;
+  --brand-dark: #08457f;
+  --bg: #eef3f8;
+  --text: #1d2733;
+  --muted: #5b6878;
+  --line: #b9c4d0;
+  --error-bg: #fdecea;
+  --error: #a3241b;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 24px 16px;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+.card {
+  width: 100%;
+  max-width: 440px;
+  padding: 28px 24px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(16, 38, 64, 0.12);
+}
+.logo { display: block; margin: 0 auto 16px; }
+h1 { margin: 0 0 8px; font-size: 1.4rem; text-align: center; }
+.lead { margin: 0 0 20px; color: var(--muted); text-align: center; }
+.status { margin: 0 0 16px; padding: 10px 12px; border-radius: 8px; background: var(--error-bg); color: var(--error); }
+.aup { margin: 0 0 20px; padding: 0 12px; border: 1px solid #d5dde6; border-radius: 8px; }
+.aup summary { padding: 10px 0; font-weight: 600; cursor: pointer; }
+.aup h2 { margin: 12px 0 4px; font-size: 1rem; }
+.aup p { margin: 0 0 10px; color: var(--muted); font-size: 0.9rem; }
+label { display: block; margin: 12px 0 4px; font-weight: 600; }
+input[type="text"], input[type="password"] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+input:focus { outline: 2px solid var(--brand); outline-offset: 1px; }
+button {
+  display: block;
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.primary { border: 0; background: var(--brand); color: #fff; }
+.primary:hover { background: var(--brand-dark); }
+.secondary { margin-top: 10px; border: 1px solid var(--line); background: #fff; color: var(--text); }
+.help { margin: 20px 0 0; color: var(--muted); font-size: 0.85rem; text-align: center; }

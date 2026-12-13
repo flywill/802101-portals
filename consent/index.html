@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>802101 Wi-Fi: usage policy</title>
+<link rel="stylesheet" href="/portal/portal.css">
+<script src="/portal/portal.js" defer></script>
+</head>
+<body>
+<main class="card">
+  <img class="logo" src="/portal/logo.svg" alt="802101" width="180" height="48">
+  <h1>Welcome to 802101 Wi-Fi</h1>
+  <p class="lead">Please read and accept the acceptable use policy to get online.</p>
+  <p id="status" class="status" role="alert" hidden></p>
+  <details class="aup">
+    <summary>Acceptable use policy</summary>
+    <h2>Using this network</h2>
+    <p>802101 provides this wireless network as a lab and guest service. Use it lawfully and responsibly; you are
+    subject to all laws and regulations that apply to Internet use.</p>
+    <h2>Security</h2>
+    <p>Wireless networks are inherently insecure and others may intercept what you send. Do not expect privacy, use
+    encrypted services (HTTPS, VPN) for anything sensitive, and keep your device up to date.</p>
+    <h2>Disclaimer</h2>
+    <p>Access is provided as is, without any guarantee of availability, security or privacy. 802101 is not
+    responsible for any loss or damage resulting from its use.</p>
+    <p>By continuing you accept this policy.</p>
+  </details>
+  <form id="portal-form" method="post" action="https://webauth.802101.xyz/login.html">
+    <input type="hidden" name="buttonClicked" value="4">
+    <input type="hidden" name="redirect_url" value="">
+    <input type="hidden" name="err_flag" value="0">
+    <button type="submit" class="primary">Accept and connect</button>
+    <button type="button" id="reject" class="secondary">Reject</button>
+  </form>
+  <p class="help">Questions? Contact the 802101 lab administrator.</p>
+</main>
+</body>
+</html>

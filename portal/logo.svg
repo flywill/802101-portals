@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="48" viewBox="0 0 180 48" role="img" aria-label="802101">
+  <g fill="none" stroke="#0a5cad" stroke-width="3" stroke-linecap="round">
+    <path d="M6 20a26 26 0 0 1 36 0"/>
+    <path d="M12 27a17 17 0 0 1 24 0"/>
+    <path d="M18 34a8 8 0 0 1 12 0"/>
+  </g>
+  <circle cx="24" cy="40" r="3" fill="#0a5cad"/>
+  <text x="54" y="34" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#1d2733">802101</text>
+</svg>
